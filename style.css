@@ -1,0 +1,50 @@
+.container {
+    display: grid;
+    justify-content: center;
+    margin: 0;
+    text-align: center;
+    margin-top: 20vh;
+
+}
+
+button {
+    margin-top: 12px;
+    background-color: blue;
+    color: white;
+    height: 25px;
+    border-radius: 19px;
+    border: 0;
+    font-size: large;
+    cursor: pointer;
+    &:hover {
+        background-color: rgb(110, 110, 189);
+        color: white;
+    }
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 2px;
+    border: 1px solidrgb(5, 5, 68)
+}
+
+input:focus {
+    background-color: rgb(243, 239, 239);
+    font-weight: bold;
+}
+
+.infos {
+    margin-top: 12px;
+}
+
+a {
+    text-decoration: none;
+    color: blue;
+    font-size: large;
+}
+
+.message {
+    margin-top: 12px;
+    font-size: medium;
+}

@@ -1,0 +1,7 @@
+Authentification à une base de données mysql
+Il y a la structure de la table dans le fichier sql dans database
+
+Pour lancer, il faut: 
+1- cloner le repo
+2- installer les dépendance
+3- configurer et creer une table user dans la base de données
